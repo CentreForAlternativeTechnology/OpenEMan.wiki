@@ -35,7 +35,16 @@ There are also four final year project student's all from [Aberyswyth University
 
 They are managed by [Colin Sauze](http://users.aber.ac.uk/cos/home/index.php).
 
-Aleksandra Badyd who is working on a Thermostat Display Console.
-Tim Stableford who is working on a Lake level monitoring system.
+Aleksandra Badyd who is working on a Thermostat Display Console.  
+
+Tim Stableford who is working on a Lake level monitoring system.  
+
 Jonathan (Jonty) Newman who is working on secure monitoring of remote systems over the internet - encryption of internal data links and gateway software.
 
+Stuart Thomas who is working on the secure monitoring of remote sensors over
+the  internet and encrypting and securing external access.
+
+##History
+The project was previously developed by Marnoch xxxxxx. He attempted to use low powered radio to communicate between the nodes and the server but found it unreliable so when Michael came aboard the communications specification was altered to use WiFi instead of low powered radio.
+
+ 
