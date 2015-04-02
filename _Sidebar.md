@@ -1,1 +1,1 @@
-[[my internal link|Developers]]
+[[Developers|Developers]]
