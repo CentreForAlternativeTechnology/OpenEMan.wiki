@@ -46,8 +46,10 @@ Stuart Thomas who is working on the secure monitoring of remote sensors over
 the  internet and encrypting and securing external access.
 
 ###Past Developers
+Marnoch Hamiltions Jones- Previous developer, also on a student placement.
+Michael Tillson - Previous developer, also on a student placement.
 
 ##History
-The project was previously developed by Marnoch xxxxxx. He attempted to use low powered radio to communicate between the nodes and the server but found it unreliable so when Michael came aboard the communications specification was altered to use WiFi instead of low powered radio.
+The project was previously developed by Marnoch Hamilton Jones. He attempted to use low powered radio to communicate between the nodes and the server but found it unreliable so when Michael came aboard the communications specification was altered to use WiFi instead of low powered radio.
 
  
