@@ -2,6 +2,7 @@
 Welcome to the OpenEMan wiki. OpenEMan stands for Open source Energy Management and that, in short is what this project aims to be. The aim of this project is to create a open source software and hardware solution to manage energy in a premises. The client's will be connected to various energy producers and users along with the heating systems and will be in communication with the server via WiFi.  
 
 ##Hardware
+###WiFi
 The hardware we are using as a server is a [Rasberry Pi B+](http://www.raspberrypi.org/products/model-b-plus/). The client side hardware we are using is a [Spark Core](https://www.spark.io/). We also hope to expand the project to monitor and eventually manage systems that don't have access to Wifi using low powered radio. 
 
 ###Low powered radio
