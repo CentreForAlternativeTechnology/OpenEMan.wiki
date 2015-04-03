@@ -6,21 +6,28 @@ Welcome to the OpenEMan wiki. OpenEMan stands for Open source Energy Management 
 The hardware we are using as a server is a [Rasberry Pi B+](http://www.raspberrypi.org/products/model-b-plus/). The client side hardware we are using is a [Spark Core](https://www.spark.io/). We also hope to expand the project to monitor and eventually manage systems that don't have access to Wifi using low powered radio. 
 
 ###Low powered radio
-nRF24l01-PA-LNA
+The low powered radio system allows a bridge between a cheap mesh network containing sensor nodes and routers to OEMan through a Raspberry Pi B+ gateway. The system is capable of synchronized sleep to conserve power, along with buffering of node reading on the gateway.
 
-Router:
-Arduino Pro Mini (ATMega328p)
-nRF24l01-PA-LNA
-DS1302 Real-time Clock
-Li-Po battery + solar panel + charge controller (unsure of models)
+####Gateway
+The gateway consists of a Raspberry Pi B+ which connects over WiFi or Ethernet to OEMan and communicates with the low power radio system through nRF24l01-PA-LNA radios.
 
-Lake Level Sensor
-Arduino Pro Mini (ATMega328p)
-nRF24l01-PA-LNA
-DS1302 Real-time Clock
-MAX485
-PTM/N/RS485 (pressure sensor)
-Li-Po battery + solar panel + charge controller (unsure of models)
+####Router
+The router acts as a bridge between end nodes and the gateway, multiple routers can be between the gateway and end node.
+A router consists of:
+* Arduino Pro Mini (ATMega328p)
+* nRF24l01-PA-LNA
+* DS1302 Real-time Clock
+* Li-Po battery + solar panel + charge controller (unsure of models)
+
+####Lake Level Sensor
+End node example, based upon the router nodes but with additional hardware to interface with the pressure sensor. This node contains the following hardware:
+* Arduino Pro Mini (ATMega328p)
+* nRF24l01-PA-LNA
+* DS1302 Real-time Clock
+* MAX485
+* PTM/N/RS485 (pressure sensor)
+* Li-Po battery + solar panel + charge controller (unsure of models)
+
 ##Software
 The server side of the project will be a modified version of [Open Energy Monitoring](http://openenergymonitor.org/emon/).The web visualization part of the project will use Open Energy Monitoring's partner [Emoncms](http://emoncms.org/).
 
@@ -36,7 +43,7 @@ There are also four final year project student's all from [Aberyswyth University
 
 They are managed by [Colin Sauze](http://users.aber.ac.uk/cos/home/index.php).
 
-Aleksandra Badyd who is working on a Thermostat Display Console.  
+Aleksandra Badyda who is working on a Thermostat Display Console.  
 
 Tim Stableford who is working on a Lake level monitoring system.  
 
